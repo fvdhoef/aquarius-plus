@@ -1,3 +1,5 @@
+__This project is no longer maintained by me. The official repository has moved to: https://github.com/1stage/aquarius-plus Any future releases can be found there.__
+
 ![Aquarius+ Logo](EndUser/images/aquarius_plus_logo_BLUE.png)
 
 **Next-generation Z80-based retro computer system**
